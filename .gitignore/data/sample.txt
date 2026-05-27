@@ -1,9 +1,0 @@
-﻿Artificial Intelligence (AI) is the simulation of human intelligence processes by computer systems. These processes include learning, reasoning, and self-correction. Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.
-
-Deep Learning is a subset of Machine Learning that uses neural networks with many layers. These deep neural networks can automatically learn representations from data such as images, sound, and text. Natural Language Processing (NLP) is a field of AI that focuses on the interaction between computers and humans through natural language.
-
-Transformers are a type of neural network architecture that has revolutionized NLP. Models like BERT and GPT are based on the transformer architecture. They use self-attention mechanisms to process input sequences in parallel, making them highly efficient for training on large datasets.
-
-LangChain is a framework for developing applications powered by language models. It provides tools for chaining together different components, managing prompts, and connecting to external data sources. LangSmith is a platform for debugging, testing, and monitoring LLM applications throughout their lifecycle.
-
-Retrieval-Augmented Generation (RAG) combines retrieval-based and generation-based approaches. In RAG, relevant documents are first retrieved from a knowledge base, and then a language model generates answers based on those retrieved documents. This approach reduces hallucinations and improves answer accuracy by grounding responses in actual data.
