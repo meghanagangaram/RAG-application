@@ -1,6 +1,7 @@
 import argparse
 import sys
 
+from app import app
 from src.config import LANGCHAIN_TRACING
 from src.document_processor import process_documents
 from src.vector_store import create_vector_store, load_vector_store

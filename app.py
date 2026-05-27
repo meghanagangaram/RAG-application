@@ -5,10 +5,10 @@ from typing import Literal
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
-from langchain.schema import Document
+from langchain_core.documents import Document
 from pydantic import BaseModel, Field
 
-from src.config import LANGCHAIN_PROJECT, LANGCHAIN_TRACING, MAX_UPLOAD_SIZE_MB, TOP_K
+from src.config import LANGCHAIN_PROJECT
 from src.document_processor import chunk_documents, clean_text
 from src.retriever import retrieve
 from src.vector_store import create_vector_store, load_vector_store, vector_store_stats

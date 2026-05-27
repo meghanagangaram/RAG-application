@@ -2,7 +2,7 @@ import re
 from collections import defaultdict
 
 import chromadb
-from langchain.schema import Document
+from langchain_core.documents import Document
 from rank_bm25 import BM25Okapi
 
 from src.config import MMR_DIVERSITY, RERANKING_MODEL, TOP_K
